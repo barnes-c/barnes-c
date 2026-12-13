@@ -3,5 +3,3 @@
 Cloud systems engineer. I build and run infrastructure on **Kubernetes** and **OpenStack**, with a big interest in automation and observability. I mostly write **Go**, with some Python and TypeScript.
 
 I'm interested in platform, SRE and cloud infrastructure roles. You can reach me by [email](mailto:christopher@barnes.biz) or on [LinkedIn](https://linkedin.com/in/barnes-c).
-
-![counter](https://en1ofmscetq0zbx.m.pipedream.net)
